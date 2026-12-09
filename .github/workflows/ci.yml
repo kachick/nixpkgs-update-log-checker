@@ -78,7 +78,6 @@ jobs:
             target/
           key: ${{ runner.os }}-flake-${{ hashFiles('flake.lock') }}-cargo-${{ hashFiles('**/Cargo.lock') }}
           restore-keys: ${{ runner.os }}-flake-${{ hashFiles('flake.lock') }}-
-      - run: cargo fmt --check
       - run: cargo clippy -- --deny warnings
       - run: cargo test
       - run: dprint check

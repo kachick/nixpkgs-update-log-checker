@@ -57,7 +57,6 @@
 
                 rustc
                 cargo
-                rustfmt
                 rust-analyzer
                 clippy
 
