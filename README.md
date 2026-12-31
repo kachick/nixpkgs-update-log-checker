@@ -52,6 +52,7 @@ For example: [nixpkgs-health-check-action](https://github.com/kachick/nixpkgs-he
 ## Limitation
 
 - The log analysis is based on experience, so it might give wrong results if it sees a pattern I’m not familiar with.
+- See [DESIGN.md](./DESIGN.md) for why this tool parses log files instead of reading the supervisor database.
 - Ideally we should respect [these skipped logs](https://github.com/NixOS/nixpkgs-update/blob/363f92cdbbf57bb13eec95c22c2b068d45fa2cea/src/Skiplist.hs#L168),
   however supporting the small subset of it
 
