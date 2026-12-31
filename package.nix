@@ -1,6 +1,8 @@
 {
   lib,
   rustPlatform,
+  pkg-config,
+  aws-lc,
   versionCheckHook,
 }:
 
@@ -22,6 +24,16 @@ rustPlatform.buildRustPackage (finalAttrs: {
   };
 
   cargoLock.lockFile = ./Cargo.lock;
+
+  nativeBuildInputs = [
+    pkg-config
+  ];
+
+  # ureq 3.6.0 switched rustls to aws-lc-rs, and cargo-setup-hook sets
+  # AWS_LC_SYS_USE_SYSTEM=1.
+  buildInputs = [
+    aws-lc
+  ];
 
   nativeInstallCheckInputs = [
     versionCheckHook
