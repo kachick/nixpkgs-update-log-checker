@@ -15,12 +15,12 @@
   },
   "excludes": [],
   "plugins": [
-    "npm:@dprint/json@0.26.0",
-    "npm:@dprint/markdown@0.29.0",
-    "npm:@dprint/toml@0.10.0",
+    "npm:@dprint/json@0.28.3",
+    "npm:@dprint/markdown@0.31.1",
+    "npm:@dprint/toml@0.11.3",
     "npm:dprint-plugin-yaml@0.6.0",
-    "npm:@dprint/nix@0.2.0",
-    "npm:@dprint/shuck@0.2.7",
+    "npm:@dprint/nix@0.4.0",
+    "npm:@dprint/shuck@0.4.1",
     "npm:@dprint/rustfmt@0.7.1"
   ]
 }
